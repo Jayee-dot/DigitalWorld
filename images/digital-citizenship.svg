@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Digital citizenship</title><desc id="desc">A student uses a laptop beside a globe and online safety symbols.</desc>
+<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#e9f7ff"/><stop offset="1" stop-color="#8bcaff"/></linearGradient><linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#2589ed"/><stop offset="1" stop-color="#0752a8"/></linearGradient></defs>
+<rect width="640" height="420" rx="28" fill="url(#sky)"/>
+<circle cx="485" cy="180" r="125" fill="#58b6e9"/><circle cx="485" cy="180" r="98" fill="#238bd0"/>
+<path d="M390 180 Q485 85 580 180 Q485 275 390 180Z" fill="none" stroke="#d9f4ff" stroke-width="5"/>
+<path d="M485 83 Q430 180 485 277 M485 83 Q540 180 485 277" fill="none" stroke="#d9f4ff" stroke-width="5"/>
+<path d="M365 180H605" stroke="#d9f4ff" stroke-width="4"/>
+<circle cx="105" cy="90" r="34" fill="#fff"/><path d="M89 91l12 12 23-27" fill="none" stroke="#20a66a" stroke-width="8" stroke-linecap="round"/>
+<path d="M315 75l22-22 22 22-22 22z" fill="#ffcf58"/><path d="M330 75h14" stroke="#fff" stroke-width="4"/>
+<circle cx="225" cy="143" r="58" fill="#f4bd91"/><path d="M168 145Q155 65 226 72Q295 78 281 151Q259 104 194 113Z" fill="#493126"/>
+<circle cx="205" cy="145" r="6" fill="#24364b"/><circle cx="245" cy="145" r="6" fill="#24364b"/><path d="M207 170q18 17 37 0" fill="none" stroke="#9d543b" stroke-width="5" stroke-linecap="round"/>
+<path d="M168 208q57-37 114 0l32 115H137z" fill="url(#shirt)"/><path d="M191 210l34 45 34-45" fill="none" stroke="#d9efff" stroke-width="6"/>
+<path d="M125 320h255l-22 25H145z" fill="#18395e"/><rect x="154" y="254" width="205" height="69" rx="9" fill="#193b62"/><rect x="164" y="263" width="185" height="51" rx="4" fill="#c8edff"/>
+<circle cx="255" cy="288" r="18" fill="#238bd0"/><path d="M241 288q14-17 28 0q-14 17-28 0" fill="none" stroke="white" stroke-width="3"/>
+<path d="M405 325q28-48 58 0" fill="none" stroke="#239c73" stroke-width="15" stroke-linecap="round"/><path d="M548 315q28-50 54 0" fill="none" stroke="#239c73" stroke-width="15" stroke-linecap="round"/>
+<circle cx="570" cy="75" r="26" fill="#fff"/><path d="M559 75h22M570 64v22" stroke="#1675c9" stroke-width="5" stroke-linecap="round"/>
+<path d="M80 230q25-32 50 0q-25 32-50 0" fill="#ff7474"/><path d="M95 222q10-12 20 0" fill="none" stroke="white" stroke-width="4"/>
+<text x="320" y="390" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#123c69">Be Safe • Be Smart • Be Responsible</text>
+</svg>

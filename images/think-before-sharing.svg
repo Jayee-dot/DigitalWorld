@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Think before sharing</title><desc id="desc">A student thinks carefully before sharing information online.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e9f7ff"/><stop offset="1" stop-color="#acd9ff"/></linearGradient></defs>
+<rect width="640" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="170" cy="355" r="105" fill="#d3edff"/><circle cx="500" cy="90" r="48" fill="#fff2c9"/>
+<rect x="335" y="45" width="245" height="155" rx="30" fill="#fff" stroke="#2678c8" stroke-width="6"/>
+<path d="M390 200l-30 40 80-40" fill="#fff" stroke="#2678c8" stroke-width="5"/>
+<text x="457" y="96" text-anchor="middle" font-family="Arial" font-size="31" font-weight="bold" fill="#123c69">THINK</text>
+<text x="457" y="135" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#123c69">BEFORE</text>
+<text x="457" y="172" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#1266c5">SHARING!</text>
+<circle cx="205" cy="143" r="62" fill="#f4bd91"/><path d="M145 145Q130 55 210 63Q280 68 269 155Q244 102 174 112Z" fill="#493126"/>
+<circle cx="184" cy="145" r="6" fill="#24364b"/><circle cx="225" cy="145" r="6" fill="#24364b"/><path d="M189 174q18-12 34 0" fill="none" stroke="#9d543b" stroke-width="5" stroke-linecap="round"/>
+<path d="M145 218q60-38 120 0l35 125H110z" fill="#f3a52d"/>
+<path d="M178 215q-25 34 5 65" fill="none" stroke="#f4bd91" stroke-width="19" stroke-linecap="round"/><path d="M180 278q13-45 54-44" fill="none" stroke="#f4bd91" stroke-width="19" stroke-linecap="round"/>
+<rect x="115" y="320" width="215" height="60" rx="10" fill="#193b62"/><rect x="127" y="330" width="191" height="38" rx="5" fill="#c8edff"/>
+<path d="M440 285l34-62 34 62z" fill="#ed5656"/><text x="474" y="273" text-anchor="middle" font-family="Arial" font-size="43" font-weight="bold" fill="#fff">!</text>
+<circle cx="570" cy="285" r="27" fill="#2678c8"/><path d="M555 285q15-20 30 0q-15 20-30 0" fill="#fff"/>
+<circle cx="375" cy="290" r="25" fill="#20a66a"/><path d="M362 290l9 9 18-21" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<text x="350" y="405" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#123c69">Check • Think • Share Responsibly</text>
+</svg>
